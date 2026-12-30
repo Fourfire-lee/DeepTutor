@@ -76,7 +76,7 @@
         </picture>
       </a>
     </td>
-    <td valign="middle">Modelflare ให้เข้าถึงโมเดลกว่า 200 รายการในราคาประหยัด ทั้ง GPT, Claude, Gemini, Grok รวมถึงโมเดลภาพและวิดีโอ พร้อมรับประกันอัตราแคชฮิตรายวันสูงสุด 85% ในกลุ่ม OpenAI ที่กำหนด และคืนเงินภายใน 24 ชั่วโมงโดยไม่ต้องแจ้งเหตุผล <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">สมัครสมาชิก</a>รับ $0.25 และเติมเงินครั้งเดียว $20 ขึ้นไปเพื่อปลดล็อกอัตราพิเศษ</td>
+    <td valign="middle">Modelflare มีโมเดลข้อความ ภาพ และวิดีโอกว่า 200 รายการในราคาประหยัด รับประกันอัตราแคชฮิตของ GPT สูงสุด 85% และคืนเงินภายใน 24 ชั่วโมงโดยไม่ต้องแจ้งเหตุผล <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">สมัครสมาชิก</a>รับ $0.25 เติมเงินครั้งเดียว $20 รับเรต GPT 0.015 เท่า หรือ $50 รับเรต Claude 0.1 เท่า</td>
   </tr>
 </table>
 

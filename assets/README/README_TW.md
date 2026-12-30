@@ -76,7 +76,7 @@
         </picture>
       </a>
     </td>
-    <td valign="middle">Modelflare 低成本接入 GPT、Claude、Gemini、Grok 及圖片、影片等 200+ 模型，指定 OpenAI 分組提供最高 85% 的每日快取命中率保障，支援 24 小時無理由退款。<a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">註冊帳號</a>即送 $0.25，單筆儲值 $20 起可解鎖特惠分組。</td>
+    <td valign="middle">Modelflare 提供 200+ 低價文字、圖片、影片模型，GPT 快取命中率保障高至 85%，24 小時無理由退款。<a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">註冊帳號</a>即送 $0.25，單筆儲值 $20 享 GPT 0.015 倍、$50 享 Claude 0.1 倍特惠。</td>
   </tr>
 </table>
 

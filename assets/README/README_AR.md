@@ -76,7 +76,7 @@
         </picture>
       </a>
     </td>
-    <td valign="middle">توفر Modelflare وصولاً منخفض التكلفة إلى أكثر من 200 نموذج، بما في ذلك GPT وClaude وGemini وGrok ونماذج الصور والفيديو، مع ضمان يومي لنسبة إصابة ذاكرة التخزين المؤقت يصل إلى 85% في مجموعات OpenAI محددة واسترداد خلال 24 ساعة دون إبداء أسباب. <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">سجّل الآن</a> واحصل على 0.25 دولار، واشحن 20 دولاراً أو أكثر دفعة واحدة لفتح أسعار خاصة.</td>
+    <td valign="middle">توفر Modelflare أكثر من 200 نموذج للنصوص والصور والفيديو بتكلفة منخفضة، مع ضمان يصل إلى 85% لإصابة ذاكرة التخزين المؤقت في GPT واسترداد خلال 24 ساعة دون إبداء أسباب. <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">سجّل الآن</a> واحصل على 0.25 دولار، واشحن 20 دولاراً دفعة واحدة لأسعار GPT بمعامل 0.015 أو 50 دولاراً لأسعار Claude بمعامل 0.1.</td>
   </tr>
 </table>
 

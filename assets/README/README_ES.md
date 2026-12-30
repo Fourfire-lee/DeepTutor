@@ -76,7 +76,7 @@
         </picture>
       </a>
     </td>
-    <td valign="middle">Modelflare ofrece acceso de bajo costo a más de 200 modelos, incluidos GPT, Claude, Gemini, Grok y modelos de imagen y video, con hasta un 85% de aciertos de caché diarios garantizados en grupos de OpenAI seleccionados y reembolso sin preguntas en 24 horas. <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">Regístrate</a> y recibe $0.25; con una recarga de $20 o más desbloqueas tarifas especiales.</td>
+    <td valign="middle">Modelflare ofrece más de 200 modelos de texto, imagen y video a bajo costo, hasta un 85% de aciertos de caché garantizados en GPT y reembolso sin preguntas en 24 horas. <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">Regístrate</a> y recibe $0.25; una recarga de $20 da tarifas GPT de 0.015× y una de $50, tarifas Claude de 0.1×.</td>
   </tr>
 </table>
 

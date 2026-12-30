@@ -76,7 +76,7 @@
         </picture>
       </a>
     </td>
-    <td valign="middle">Modelflare कम लागत पर GPT, Claude, Gemini, Grok और image व video सहित 200+ models तक access देता है, चुनिंदा OpenAI groups पर 85% तक की दैनिक cache-hit guarantee और 24 घंटे के भीतर बिना कारण refund के साथ। <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">साइन अप करें</a> और $0.25 पाएं; एक बार में $20 या अधिक top up करने पर विशेष दरें unlock होती हैं।</td>
+    <td valign="middle">Modelflare कम लागत पर 200+ text, image और video models देता है, GPT पर 85% तक की cache-hit guarantee और 24 घंटे के भीतर बिना कारण refund के साथ। <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">साइन अप करें</a> और $0.25 पाएं; एक बार में $20 top up करने पर GPT 0.015× और $50 पर Claude 0.1× दरें मिलती हैं।</td>
   </tr>
 </table>
 

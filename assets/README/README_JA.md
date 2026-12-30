@@ -76,7 +76,7 @@
         </picture>
       </a>
     </td>
-    <td valign="middle">Modelflareは、GPT、Claude、Gemini、Grokに加え画像・動画など200以上のモデルを低コストで利用できます。対象のOpenAIグループでは最大85%の日次キャッシュヒット率を保証し、24時間以内なら理由を問わず返金可能です。<a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">登録</a>で$0.25を進呈、1回$20以上のチャージで特別料金グループを利用できます。</td>
+    <td valign="middle">Modelflareは200以上のテキスト・画像・動画モデルを低価格で提供し、GPTのキャッシュヒット率を最大85%保証、24時間以内なら理由を問わず返金可能です。<a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">登録</a>で$0.25を進呈、1回$20のチャージでGPTが0.015倍、$50でClaudeが0.1倍の特別料金になります。</td>
   </tr>
 </table>
 
