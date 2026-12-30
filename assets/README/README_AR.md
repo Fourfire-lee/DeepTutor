@@ -66,6 +66,18 @@
     </td>
     <td valign="middle">ModelGo هي منصة API للذكاء الاصطناعي توفر وصولاً موحداً إلى النماذج الرئيسية، بما في ذلك Claude وGPT وGemini وDeepSeek (خصم 40% على v4.1 Flash). <a href="https://modelgo.ai/?utm_source=deeptutor&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=deeptutor&amp;ad_group_id=readme">سجّل الآن</a> واحصل على مكافأة تصل إلى 25 دولاراً عند شحن رصيدك.</td>
   </tr>
+  <tr>
+    <td width="240" align="center" valign="middle">
+      <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../../assets/figs/partners/modelflare-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="../../assets/figs/partners/modelflare.svg">
+          <img src="../../assets/figs/partners/modelflare.svg" alt="Modelflare" height="38">
+        </picture>
+      </a>
+    </td>
+    <td valign="middle">توفر Modelflare وصولاً منخفض التكلفة إلى أكثر من 200 نموذج، بما في ذلك GPT وClaude وGemini وGrok ونماذج الصور والفيديو، مع ضمان يومي لنسبة إصابة ذاكرة التخزين المؤقت يصل إلى 85% في مجموعات OpenAI محددة واسترداد خلال 24 ساعة دون إبداء أسباب. <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">سجّل الآن</a> واحصل على 0.25 دولار، واشحن 20 دولاراً أو أكثر دفعة واحدة لفتح أسعار خاصة.</td>
+  </tr>
 </table>
 
 #### الشركاء

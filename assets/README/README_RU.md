@@ -66,6 +66,18 @@
     </td>
     <td valign="middle">ModelGo — это платформа ИИ API, предоставляющая единый доступ к основным моделям, включая Claude, GPT, Gemini и DeepSeek (скидка 40% на v4.1 Flash). <a href="https://modelgo.ai/?utm_source=deeptutor&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=deeptutor&amp;ad_group_id=readme">Зарегистрируйтесь</a> и получите бонус до $25 при пополнении счёта.</td>
   </tr>
+  <tr>
+    <td width="240" align="center" valign="middle">
+      <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../../assets/figs/partners/modelflare-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="../../assets/figs/partners/modelflare.svg">
+          <img src="../../assets/figs/partners/modelflare.svg" alt="Modelflare" height="38">
+        </picture>
+      </a>
+    </td>
+    <td valign="middle">Modelflare даёт недорогой доступ к 200+ моделям, включая GPT, Claude, Gemini, Grok, а также модели для изображений и видео, с гарантией до 85% ежедневных попаданий в кэш в отдельных группах OpenAI и возвратом средств без объяснения причин в течение 24 часов. <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">Зарегистрируйтесь</a> и получите $0.25; разовое пополнение от $20 открывает специальные тарифы.</td>
+  </tr>
 </table>
 
 #### Партнёры

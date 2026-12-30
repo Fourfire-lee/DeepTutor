@@ -66,6 +66,18 @@
     </td>
     <td valign="middle">ModelGoは、Claude、GPT、Gemini、DeepSeekを含む主要モデルへの統合アクセスを提供するAI APIプラットフォームです（v4.1 Flashが40%オフ）。<a href="https://modelgo.ai/?utm_source=deeptutor&amp;utm_medium=sponsorship&amp;utm_content=readme&amp;campaign_id=deeptutor&amp;ad_group_id=readme">登録</a>してチャージすると、最大$25のボーナスを受け取れます。</td>
   </tr>
+  <tr>
+    <td width="240" align="center" valign="middle">
+      <a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../../assets/figs/partners/modelflare-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="../../assets/figs/partners/modelflare.svg">
+          <img src="../../assets/figs/partners/modelflare.svg" alt="Modelflare" height="38">
+        </picture>
+      </a>
+    </td>
+    <td valign="middle">Modelflareは、GPT、Claude、Gemini、Grokに加え画像・動画など200以上のモデルを低コストで利用できます。対象のOpenAIグループでは最大85%の日次キャッシュヒット率を保証し、24時間以内なら理由を問わず返金可能です。<a href="https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=deeptutor">登録</a>で$0.25を進呈、1回$20以上のチャージで特別料金グループを利用できます。</td>
+  </tr>
 </table>
 
 #### パートナー
